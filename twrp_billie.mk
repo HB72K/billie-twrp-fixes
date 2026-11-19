@@ -19,6 +19,9 @@ PRODUCT_RELEASE_NAME := billie
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_minimal.mk)
 
+# Dynamic partitions (A/B)
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
 # Inherit from our custom product configuration
 $(call inherit-product, vendor/twrp/config/common.mk)
 
