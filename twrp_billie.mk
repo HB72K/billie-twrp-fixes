@@ -17,6 +17,7 @@
 # Release name
 PRODUCT_RELEASE_NAME := billie
 
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_minimal.mk)
 
 # Dynamic partitions (A/B)

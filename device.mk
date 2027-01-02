@@ -21,10 +21,10 @@ PRODUCT_PLATFORM := lito
 
 # A/B support
 PRODUCT_PACKAGES += \
-    otapreopt_script \
-    update_engine \
-    update_engine_sideload \
-    update_verifier
+    #otapreopt_script \
+    #update_engine \
+    #update_engine_sideload \
+    #update_verifier
 
 
 AB_OTA_POSTINSTALL_CONFIG += \
@@ -49,3 +49,6 @@ PRODUCT_HOST_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+PRODUCT_PACKAGES += libresetprop
+
